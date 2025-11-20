@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kshitiz Sharma | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333333e9;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px;
+            background: #0e09a7;
+            color: white;
+        }
+
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #e68d06;
+            padding: 12px;
+            gap: 25px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00ccff;
+        }
+
+        section {
+            width: 80%;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        #about img {
+            border-radius: 50%;
+            margin: 15px 0;
+            
+        }
+
+         table {
+            width: 100%;
+            max-width: 500px;
+            margin: auto;
+            border-collapse: collapse;
+            
+        }
+
+
+        table th, table td {
+            padding: 12px;
+            border: 1px solid #1247e7;
+        }
+        .hello{
+            background-color: rgb(0, 38, 255);
+        }       
+
+        
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            width: 90%;
+            max-width: 300px;
+            margin: 20px auto;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 40px;
+        }
+
+        
+        .btn {
+            padding: 12px 20px;
+            background: #222;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background: #444;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header id="top">
+        <h1>My Portfolio</h1>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    
+    <section id="about">
+        <h2>About Me</h2><br>
+
+        <img src="dp.jpg" alt="My DP" height="120px">
+        <p>Hello! My name is <b>Kshitiz Sharma</b>. I am learning web development and this is my second portfolio website.</p>
+    </section>
+
+    <hr>
+
+    
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <table>
+            <tr>
+                <th class="hello">Skill</th>
+                <th class="hello">Level</th>
+            </tr>
+            <tr>
+                <td>HTML</td>
+                <td>Learning</td>
+            </tr>
+            <tr>
+                <td>CSS</td>
+                <td>Learning</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Learning</td>
+            </tr>
+        </table>
+    </section>
+
+    <hr>
+
+    
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <img src="https://i.pravatar.cc/250?img=12" width="200" height="200" alt="Project Img">
+            <p>This is my HTML project.</p>
+        </div>
+
+    </section>
+
+    <hr>
+
+    
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <table>
+                <tr>
+                    <td><label>Name:</label></td>
+                    <td><input type="text" placeholder="Enter your name" name="username"></td>
+                </tr>
+                <tr>
+                    <td><label>Email:</label></td>
+                    <td><input type="email" placeholder="Enter your email" name="email"></td>
+                </tr>
+                <tr>
+                    <td><label>Message:</label></td>
+                    <td><textarea rows="2" placeholder="Write your message" name="message"></textarea></td>
+                </tr>
+                <tr>
+                    <td colspan="2">
+                        <button type="submit" class="btn">Send</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <a href="#top" class="btn">Back to Top</a>
+
+    </section>
+
+    <footer>
+        Created by Kshitiz Sharma...
+    </footer>
+
+</body>
+</html>
